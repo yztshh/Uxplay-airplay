@@ -1,0 +1,11 @@
+build/
+build-win/
+dist-win/
+dist-final/
+picture/
+.vscode/
+.codex
+nul
+Users27385Downloadswinget-export.json
+*.zip
+*.log
